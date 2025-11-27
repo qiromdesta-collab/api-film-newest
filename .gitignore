@@ -1,0 +1,7 @@
+# Node Modules
+node_modules/
+# Environment variables
+.env
+
+PORT=3300
+MONGODB_URI="mongodb://localhost:27017/filmDatabase"
