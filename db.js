@@ -1,14 +1,12 @@
 // db.js
 const { Pool } = require('pg');
+require('dotenv').config();
+
 
 // Konfigurasi koneksi menggunakan environment variables
 // Pastikan variabel ini ada di file .env Anda!
 const pool = new Pool({
-    user: process.env.DB_USER,
-    host: process.env.DB_HOST,
-    database: process.env.DB_NAME,
-    password: process.env.DB_PASSWORD,
-    port: process.env.DB_PORT || 5432,
+    connectionString: process.env.DATABASE_URL,
     // Menambahkan SSL/TLS jika Anda menggunakan layanan hosting database
     ssl: {
         rejectUnauthorized: false
